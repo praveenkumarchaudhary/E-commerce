@@ -1,0 +1,31 @@
+.card {
+    height: 200px;
+    width: 420px;
+}
+
+.grid-3.fade-in {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+#total-habits {
+    margin-top: 10px;
+    font-size: 40px;
+    font-weight: 900;
+    color: #6366f1;
+}
+
+#complete-habits {
+    margin-top: 10px;
+    font-size: 40px;
+    font-weight: 900;
+    color: rgb(21, 81, 21);
+}
+
+#total-task {
+    margin-top: 10px;
+    font-size: 40px;
+    font-weight: 900;
+    color: rgb(188, 29, 188)
+}

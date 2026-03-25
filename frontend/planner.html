@@ -8,7 +8,36 @@
     <link rel="stylesheet" href="Css/global.css">
 </head>
 <body>
-    
-    <script src="Java-script/planner.js"></script>
+    <nav class="navbar">
+        <div class="logo">Daily Manager</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="habit.html">Habits</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+    <main class="container fade-in">
+        <header class="page-header">
+            <h1>Daily Planner</h1>
+            <p>Oragnize your day with a simple schedule planner.</p>
+        </header>
+        
+        <div class="card">
+            <div class="input-group">
+                <input type="text" id="planner-input" placeholder="What do you need to do?">
+                <input type="time" id="planner2-input" placeholder="12:30 pm">
+                <button id="button">Add Tasks</button>
+            </div>
+            
+            <ul class="item-list" id="planner-list">
+                <!-- Data populated dynamically via Javascript -->
+            </ul>
+        </div>
+    </main>
+<script src="java-script/planner.js"></script>  
+<script src="java-script/global.js"></script>   
 </body>
 </html>

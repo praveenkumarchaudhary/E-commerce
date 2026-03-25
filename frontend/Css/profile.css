@@ -1,0 +1,38 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.name input{
+    width: 100%;
+    margin-top: 8px;
+}
+.name textarea{
+    width: 100%;
+
+}
+.btn button{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.name{
+    margin-top: 20px;
+}
+
+
+.box{
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+    border: 1px solid var(--border-color);
+    background-color: #6366f1;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}

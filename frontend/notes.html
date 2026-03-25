@@ -1,14 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="Css/notes.css">
+    <title>Daily Life Manager - Habits</title>
     <link rel="stylesheet" href="Css/global.css">
+    <link rel="stylesheet" href="Css/notes.css">
 </head>
+
 <body>
-    
+    <nav class="navbar">
+        <div class="logo">Daily Manager</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="habit.html">Habits</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+
+    <main class="container fade-in">
+        <header class="page-header">
+            <h1>Quick Notes</h1>
+            <p>Jot down your thoughts, ideas, or reminders</p>
+        </header>
+
+        <div class="card">
+            <div class="input-group">
+                <textarea id="textarea" placeholder="write your notes here..."></textarea>
+                <button id="add-note-btn">Save Note</button>
+            </div>
+
+            <ul class="item-list" id="notes-list">
+                <!-- Data populated dynamically via Javascript -->
+            </ul>
+        </div>
+    </main>
+
     <script src="Java-script/notes.js"></script>
+    <script src="Java-script/global.js"></script>
 </body>
+
 </html>
